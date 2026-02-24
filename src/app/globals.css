@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:wght@300;400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --color-forest: #2c5545;
+  --color-forest-dark: #1e3d30;
+  --color-forest-light: #3a6b58;
+  --color-sage: #8cb3a0;
+  --color-sage-light: #a8c9b8;
+  --color-teal: #5a9e8f;
+  --color-teal-light: #7fbfb0;
+  --color-teal-dark: #4a8575;
+  --color-cream: #f5f0e8;
+  --color-cream-dark: #e8dfd2;
+  --color-mint: #dce8e2;
+  --color-mint-dark: #c5d8ce;
+  --color-sand: #d4c5a0;
+  --color-sand-light: #e8dcc0;
+  --color-dark: #1a2e25;
+  --color-dark-text: #2c3e35;
+  --color-gray-text: #5a6b62;
+  --color-background: #ffffff;
+  --color-foreground: #1a2e25;
+  --color-primary: #2c5545;
+  --color-secondary: #8cb3a0;
+  --color-accent: #c9b97a;
+  --color-accent-foreground: #2c3e35;
+  --color-ring: #c9b97a;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading: "Montserrat", sans-serif;
+  --font-heading-size: 36px;
+  --font-heading-weight: 700;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+}
+
+html {
+  background: #95c4cc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-sage);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-forest);
+}
+
+@keyframes scroll-dot-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}

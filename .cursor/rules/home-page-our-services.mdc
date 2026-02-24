@@ -1,0 +1,26 @@
+---
+description: Keep the Our Services section on the home page — do not remove it
+globs: src/app/page.tsx
+alwaysApply: false
+---
+
+# Home Page: Our Services Section (Do Not Remove)
+
+## Required section
+
+The **Our Services** block on the home page (`src/app/page.tsx`) is a required section and must **not** be removed or replaced when making other changes.
+
+## What it includes
+
+- Section with light green background
+- Centered heading: **Our Services**
+- Subheading: "We offer comprehensive social media management and professional photography services to elevate your brand."
+- Two cards side by side:
+  1. **Social Media Management** — palm/leaves background image, overlay, white title/description, "Learn More →" button (light beige, dark text)
+  2. **Photography Services** — camera image, overlay, white title/description, "Learn More →" button (light beige, dark text)
+
+## When editing the home page
+
+- Adding or changing other sections (e.g. "Ready to Work Together?", CTA, testimonials) must **not** remove or replace this Our Services section.
+- If a user asks to "replace" or "remove" a section, confirm which section they mean; do not assume the Our Services block should be removed.
+- The Our Services section is marked in code with: `KEEP: Required home section — header + 2 cards. Do not remove.`
